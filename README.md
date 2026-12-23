@@ -2,7 +2,7 @@
 
 Code for **ExoDyn**, from the paper *Hyper-Dynamic Robot Manipulation*.
 
-Zhenyang Feng, Jimin Heo, Erik Sudderth, Unnat Jain<br>
+[Zhenyang Feng](https://defisch.github.io/), [Jimin Heo](https://jimin-heo.github.io/), [Erik Sudderth](https://ics.uci.edu/~sudderth/), [Unnat Jain](https://unnat.github.io/)<br>
 University of California, Irvine
 
 [Paper](https://arxiv.org/abs/2612.29536) | [Project page](https://exodyn-robot.github.io/)
